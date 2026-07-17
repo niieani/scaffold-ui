@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+**/__screenshots__/
+**/.vitest-attachments/
+*.tsbuildinfo
+*.local
+*.local/
+temp.local/
+references/
+ui/apps/web/src/routeTree.gen.ts

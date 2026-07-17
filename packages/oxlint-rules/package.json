@@ -1,0 +1,17 @@
+{
+  "name": "@scaffold/oxlint-rules",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run --config vitest.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "eslint": "catalog:",
+    "oxc-parser": "catalog:",
+    "vitest": "catalog:"
+  }
+}

@@ -1,0 +1,15 @@
+version = 1
+
+[[repository]]
+branch = "main"
+name = "tanstack-router"
+url = "https://github.com/TanStack/router.git"
+shallow = true
+sparse = ["docs"]
+
+[[repository]]
+branch = "main"
+name = "vitest"
+url = "https://github.com/vitest-dev/vitest.git"
+shallow = true
+sparse = ["docs/guide", "docs/api"]

@@ -1,0 +1,5 @@
+{
+  "routesDirectory": "./ui/apps/web/src/routes",
+  "generatedRouteTree": "./ui/apps/web/src/routeTree.gen.ts",
+  "routeFileIgnorePattern": "\\.test\\.tsx$"
+}
